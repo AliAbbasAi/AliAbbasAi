@@ -4,7 +4,7 @@
 
 I'm a final-year Business Analytics student at FAST-NUCES Karachi. I build tools that measure financial risk, and that say so when the data can't support an answer.
 
-**Open to internships in finance, business and data analysis.** [Try Jules Intel live](https://julesintel.vercel.app)
+**Open to internships in finance, business and data analysis.** [See my portfolio](https://aliabbashaider.vercel.app) or [try Jules Intel live](https://julesintel.vercel.app)
 
 ## What I work with
 
